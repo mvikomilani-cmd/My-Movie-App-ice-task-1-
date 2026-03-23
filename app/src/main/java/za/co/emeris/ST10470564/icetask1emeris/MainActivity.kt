@@ -16,7 +16,7 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        val trailerButton = findViewById<Button>(R.id.trailerButton)
+        val trailerButton = findViewById<Button>(R.id.TrailorButton)
 
         trailerButton.setOnClickListener {
             val intent = Intent(
